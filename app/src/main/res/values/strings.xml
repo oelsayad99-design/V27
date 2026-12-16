@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Service</string>
+    <string name="accessibility_service_description">Logs typed text locally on the device to send periodic backups to your personal email.</string>
+    <string name="device_admin_description">Protects Service from accidental or unauthorized uninstallation.</string>
+
+    <string name="title_background_health">Background Health</string>
+    <string name="subtitle_system_status">System Status</string>
+
+    <string name="status_accessibility_title">Accessibility Service</string>
+    <string name="status_battery_title">Battery Unrestricted</string>
+    <string name="status_bg_service_title">Background Service</string>
+    <string name="battery_optimization_on">Battery Optimization : On</string>
+
+    <string name="btn_lock">Hide</string>
+
+    <string name="title_service_controls">Service Controls</string>
+    <string name="subtitle_service_controls">Operational Commands</string>
+    <string name="btn_open_accessibility">Accessibility Settings</string>
+    <string name="btn_disable_battery_opt">Battery Optimization</string>
+    <string name="btn_open_app_info">Open App in Settings</string>
+    <string name="btn_start_bg_service">Start Service</string>
+    <string name="btn_stop_bg_service">Stop Service</string>
+    <string name="btn_start_voice_transcriber">Start Voice</string>
+    <string name="btn_stop_voice_transcriber">Stop Voice</string>
+    <string name="btn_start_screen_capture">Start Screen</string>
+    <string name="btn_stop_screen_capture">Stop Screen</string>
+    <string name="btn_uninstall_lock_off">Uninstall Protection: OFF (Tap to Enable)</string>
+    <string name="btn_uninstall_lock_on">Uninstall Protection: ON (Tap to Disable)</string>
+
+    <string name="title_backup_settings">Performance</string>
+    <string name="subtitle_backup_settings">Automatic Cloud Backups</string>
+    <string name="btn_backup_status">Status</string>
+    <string name="backup_status_configured">● Configured</string>
+    <string name="backup_status_not_configured">● Not Configured</string>
+    <string name="label_email">Email Address</string>
+    <string name="hint_email">example@gmail.com</string>
+    <string name="label_app_password">Google App Password</string>
+    <string name="hint_app_password">16-character App Password</string>
+    <string name="label_interval_minutes">Auto-Send Interval (Minutes)</string>
+    <string name="default_interval_minutes">15</string>
+    <string name="btn_save_and_schedule">Save &amp; Schedule</string>
+    <string name="btn_test_send_now">Send Test Email Now</string>
+
+    <string name="bg_channel_name">Background Service</string>
+    <string name="bg_channel_description">Shows that the background backup service is active.</string>
+    <string name="bg_notification_title">Text Backup Logger</string>
+    <string name="bg_notification_text">Background service is running</string>
+
+    <string name="voice_channel_name">Voice Recorder</string>
+    <string name="voice_channel_description">Shows when microphone audio recording is active.</string>
+    <string name="voice_notification_title">Voice Recorder Active</string>
+    <string name="voice_notification_text">Microphone is recording audio</string>
+
+    <string name="screen_channel_name">Screen Capture</string>
+    <string name="screen_channel_description">Shows when periodic screen capture is active.</string>
+    <string name="screen_notification_title">Screen Monitor Active</string>
+    <string name="screen_notification_text">Capturing screen every 5 minutes</string>
+</resources>
